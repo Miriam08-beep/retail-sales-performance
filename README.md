@@ -27,6 +27,10 @@ Analyzed sales performance and customer activity for a retail business using Goo
 
 **Total Data:** 150 transactions, 451 units sold
 
+### 📊 View Live Data
+**Live Google Sheets:** [Click here to view the cleaned Retail Sales dataset](https://docs.google.com/spreadsheets/d/18kqhhwrv0R83_28snmZCt2ZwzI1ZtAR2Qk9qlvTbsZU/edit?usp=drivesdk)
+
+> Dataset contains 3 sheets: Customers, Products, Transactions. Cleaned and analyzed in Google Sheets, SQL, and Power BI.
 ---
 
 ## 🧹 Data Cleaning (Google Sheets)
